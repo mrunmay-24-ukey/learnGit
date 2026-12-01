@@ -1,1 +1,1 @@
-console.log("Hello world from hollowscript")
+console.log("Hello world from hollowscript s")
